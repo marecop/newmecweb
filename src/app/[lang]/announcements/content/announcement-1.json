@@ -1,0 +1,17 @@
+{
+  "id": "announcement-1",
+  "date": "2024-06-15",
+  "order": 1,
+  "title": {
+    "en": "New Smartphone Series Launch",
+    "zh": "新智能手机系列发布",
+    "zh-TW": "新智能手機系列發布"
+  },
+  "content": {
+    "en": "We're excited to announce our latest smartphone series will be unveiled next month. Stay tuned for groundbreaking features and cutting-edge design.",
+    "zh": "我们很高兴地宣布，我们最新的智能手机系列将于下月发布。敬请期待突破性的功能和前沿设计。",
+    "zh-TW": "我們很高興地宣布，我們最新的智能手機系列將於下月發布。敬請期待突破性的功能和前沿設計。"
+  },
+  "thumbnailImage": "/image4.jpg",
+  "tags": ["smartphones", "product launch", "technology"]
+} 

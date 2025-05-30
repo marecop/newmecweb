@@ -1,0 +1,17 @@
+{
+  "id": "announcement-3",
+  "date": "2024-06-01",
+  "order": 3,
+  "title": {
+    "en": "MEC Cloud Service Expanded",
+    "zh": "MEC云服务扩展",
+    "zh-TW": "MEC雲端服務擴展"
+  },
+  "content": {
+    "en": "We have expanded our cloud service capacity by 200% to meet growing demand. Business customers can now enjoy enhanced performance and reliability.",
+    "zh": "我们已将云服务容量扩展了200%，以满足不断增长的需求。企业客户现在可以享受增强的性能和可靠性。",
+    "zh-TW": "我們已將雲端服務容量擴展了200%，以滿足不斷增長的需求。企業客戶現在可以享受增強的性能和可靠性。"
+  },
+  "thumbnailImage": "/mecpark2.jpg",
+  "tags": ["cloud", "services", "business"]
+} 

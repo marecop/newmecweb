@@ -1,0 +1,47 @@
+{
+  "navigation": {
+    "home": "首頁",
+    "products": "產品",
+    "services": "服務",
+    "about": "關於",
+    "contact": "聯絡我們"
+  },
+  "hero": {
+    "title": "歡迎來到馬可士易蘭公司",
+    "subtitle": "透過科技與創新塑造未來",
+    "cta": "探索我們的產品"
+  },
+  "products": {
+    "title": "我們的產品",
+    "smartphones": "智能手機",
+    "computers": "電腦",
+    "tvs": "智能電視",
+    "chips": "半導體"
+  },
+  "services": {
+    "title": "我們的服務",
+    "cloud": "雲端服務",
+    "retail": "零售門市",
+    "support": "技術支援",
+    "consulting": "商業諮詢"
+  },
+  "about": {
+    "title": "關於MEC",
+    "description": "馬可士易蘭公司(MEC)是一家現代科技公司，致力於構建能夠提升日常生活的尖端技術。從智能手機到半導體，我們創造的產品不斷推動創新的界限。",
+    "leadership": "我們的領導團隊",
+    "facility": "我們的設施",
+    "facilityDesc": "在馬可士易蘭公司，我們投資最先進的設施以支持創新和生產。我們的總部擁有先進的研究實驗室、生產廠房和協作工作空間，旨在促進創意和效率。"
+  },
+  "contact": {
+    "title": "聯絡我們",
+    "name": "姓名",
+    "email": "電子郵件",
+    "message": "訊息",
+    "submit": "提交"
+  },
+  "footer": {
+    "copyright": "© 2024 馬可士易蘭公司。保留所有權利。",
+    "privacy": "隱私政策",
+    "terms": "服務條款"
+  }
+} 

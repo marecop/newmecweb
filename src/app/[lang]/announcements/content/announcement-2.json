@@ -1,0 +1,17 @@
+{
+  "id": "announcement-2",
+  "date": "2024-06-10",
+  "order": 2,
+  "title": {
+    "en": "MEC Opens New Store in Shanghai",
+    "zh": "MEC在上海开设新店",
+    "zh-TW": "MEC在上海開設新店"
+  },
+  "content": {
+    "en": "We are proud to announce the opening of our newest retail store in Shanghai. Visit us at Shanghai Mall to experience our latest products firsthand.",
+    "zh": "我们自豪地宣布在上海开设最新的零售店。欢迎莅临上海商城体验我们的最新产品。",
+    "zh-TW": "我們自豪地宣布在上海開設最新的零售店。歡迎蒞臨上海商城體驗我們的最新產品。"
+  },
+  "thumbnailImage": "/mecpark.jpg",
+  "tags": ["retail", "stores", "Shanghai"]
+} 

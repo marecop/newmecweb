@@ -1,0 +1,47 @@
+{
+  "navigation": {
+    "home": "Home",
+    "products": "Products",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Welcome to Marcus Elam Corporation",
+    "subtitle": "Crafting the future through technology and innovation",
+    "cta": "Discover Our Products"
+  },
+  "products": {
+    "title": "Our Products",
+    "smartphones": "Smartphones",
+    "computers": "Computers",
+    "tvs": "Smart TVs",
+    "chips": "Semiconductors"
+  },
+  "services": {
+    "title": "Our Services",
+    "cloud": "Cloud Services",
+    "retail": "Retail Stores",
+    "support": "Technical Support",
+    "consulting": "Business Consulting"
+  },
+  "about": {
+    "title": "About MEC",
+    "description": "Marcus Elam Corporation (MEC) is a modern tech company established with the mission to build cutting-edge technology that enhances everyday life. From smartphones to semiconductors, we create products that push the boundaries of innovation.",
+    "leadership": "Our Leadership Team",
+    "facility": "Our Facility",
+    "facilityDesc": "At Marcus Elam Corporation, we invest in state-of-the-art facilities to support our innovation and production. Our headquarters features advanced research labs, manufacturing plants, and collaborative workspaces designed to foster creativity and efficiency."
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Submit"
+  },
+  "footer": {
+    "copyright": "© 2024 Marcus Elam Corporation. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+} 

@@ -1,0 +1,47 @@
+{
+  "navigation": {
+    "home": "首页",
+    "products": "产品",
+    "services": "服务",
+    "about": "关于",
+    "contact": "联系"
+  },
+  "hero": {
+    "title": "欢迎来到马库斯·伊拉姆公司",
+    "subtitle": "通过技术和创新塑造未来",
+    "cta": "探索我们的产品"
+  },
+  "products": {
+    "title": "我们的产品",
+    "smartphones": "智能手机",
+    "computers": "电脑",
+    "tvs": "智能电视",
+    "chips": "半导体"
+  },
+  "services": {
+    "title": "我们的服务",
+    "cloud": "云服务",
+    "retail": "零售商店",
+    "support": "技术支持",
+    "consulting": "商业咨询"
+  },
+  "about": {
+    "title": "关于MEC",
+    "description": "马库斯·伊拉姆公司（MEC）是一家现代科技公司，成立的使命是打造提升日常生活的尖端技术。从智能手机到半导体，我们创造的产品推动了创新的边界。",
+    "leadership": "我们的领导团队",
+    "facility": "我们的设施",
+    "facilityDesc": "在马库斯·伊拉姆公司，我们投资于最先进的设施来支持我们的创新和生产。我们的总部设有先进的研究实验室、制造工厂和协作工作空间，旨在促进创造力和效率。"
+  },
+  "contact": {
+    "title": "联系我们",
+    "name": "姓名",
+    "email": "邮箱",
+    "message": "信息",
+    "submit": "提交"
+  },
+  "footer": {
+    "copyright": "© 2024 马库斯·伊拉姆公司。保留所有权利。",
+    "privacy": "隐私政策",
+    "terms": "服务条款"
+  }
+} 
